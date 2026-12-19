@@ -4,7 +4,7 @@
 
 I'm Okasha Khan. I build AI automations, websites and the integrations that hold them together.
 
-**[See my portfolio](https://okasha-khan-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/okasha-khan-652015309/) · [Email](mailto:okashamudassar123@gmail.com)
+**[See my portfolio](https://okasha-khan-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/okasha-khan-064491419/) · [Email](mailto:okashamudassar123@gmail.com)
 
 ### Systems
 
